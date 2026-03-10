@@ -34,7 +34,6 @@
 img{
     height: 250px;
     width: 600px;
-    border: 15px solid #DDDDDD;
 }
 
 .main{
@@ -43,7 +42,7 @@ img{
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0px 120px;
+    padding: 0px 12px;
 }
 
 .hero h1{
@@ -63,4 +62,17 @@ img{
         font-size: 15px;
         margin: 10px;
         border: none;
+}
+.switch{
+    display: flex;
+    align-items: center;
+    width:5rem;
+    height: 2rem;
+    justify-content: space-evenly;
+    padding: 5px 10px ;
+    outline: none;
+    background-color: rgb(35, 83, 196);
+    border-radius: 15px;
+    cursor: pointer;
+
 }
